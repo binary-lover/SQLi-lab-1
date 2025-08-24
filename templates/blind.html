@@ -1,0 +1,8 @@
+
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Boolean Blind</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"></head><body class="bg-light">
+<div class="container py-4"><a href="/">Back</a><h2>Boolean Blind</h2>
+<p>Provide a numeric expression — the page returns FOUND if the expression evaluates to an existing user id.</p>
+<form method="get"><div class="input-group mb-3"><input name="q" class="form-control" placeholder="e.g., 1 OR 1=1"><button class="btn btn-primary">Check</button></div></form>
+{% if q %}<div class="mb-3"><strong>Query used:</strong> <code>{{ query }}</code></div><div class="alert alert-secondary">{{ info }}</div>{% endif %}
+</div></body></html>

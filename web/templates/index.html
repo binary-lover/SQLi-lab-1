@@ -1,0 +1,22 @@
+
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Complex SQLi Challenges</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+<div class="container py-4">
+  <h1>Acme Security Lab — Multi-route SQLi Challenges</h1>
+  <p class="text-muted">Several endpoints are intentionally vulnerable. Explore them to learn different SQLi techniques.</p>
+  <ul>
+    <li><a href="/login">/login</a> — SQLi to bypass authentication</li>
+    <li><a href="/search">/search?q=...</a> — union-based via search</li>
+    <li><a href="/user?id=1">/user</a> — error-based (inspect SQL errors)</li>
+    <li><a href="/blind?q=">/blind</a> — blind boolean (observe response length)</li>
+    <li><a href="/time?q=">/time</a> — time-based (use MySQL SLEEP)</li>
+    <li><a href="/stored">/stored</a> — stored-procedure / stored-proc injection</li>
+    <li><a href="/comment">/comment</a> — second-order: store then later executed</li>
+  </ul>
+</div>
+</body></html>
