@@ -1,3 +1,6 @@
+@app.route('/admin_dashboard')
+def admin_dashboard():
+    return render_template('admin_dashboard.html')
 
 from flask import Flask, request, render_template, redirect, url_for
 import pymysql, os, traceback, time
@@ -33,7 +36,7 @@ def login():
                 cur.execute(query)
                 row = cur.fetchone()
             if row:
-                return render_template('success.html', title='Login Success', message=f'Welcome {row["name"]}!')
+                return redirect(url_for('admin_dashboard'))
             else:
                 msg = 'Invalid credentials.'
         except Exception as e:
